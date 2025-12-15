@@ -99,21 +99,21 @@ const asciiArts = [
 // console.log("We have", messageComponents.outcomes.length, "outcomes");
 
 
-// Helper function to get a random item from any array
-const getRandomItem = (array) => {
-  const randomIndex = Math.floor(Math.random() * array.length);
-  return array[randomIndex];
-};
+// // Helper function to get a random item from any array
+// const getRandomItem = (array) => {
+//   const randomIndex = Math.floor(Math.random() * array.length);
+//   return array[randomIndex];
+// };
 
-// Step 6: Generate the full motivational message
-const generateMessage = () => {
-  const affirmation = getRandomItem(messageComponents.affirmations);
-  const action = getRandomItem(messageComponents.actions);
-  const outcome = getRandomItem(messageComponents.outcomes);
+// // Step 6: Generate the full motivational message
+// const generateMessage = () => {
+//   const affirmation = getRandomItem(messageComponents.affirmations);
+//   const action = getRandomItem(messageComponents.actions);
+//   const outcome = getRandomItem(messageComponents.outcomes);
 
-  // Combine into a cohesive, nicely formatted message
-  return `Today, ${affirmation}.\n${action}, ${outcome}`;
-};
+//   // Combine into a cohesive, nicely formatted message
+//   return `Today, ${affirmation}.\n${action}, ${outcome}`;
+// };
 
 // // Display a nice header
 // console.log("Your Daily Motivational Message");
@@ -126,15 +126,42 @@ const generateMessage = () => {
 // console.log("You Can Run again for a new message!");
 
 //===STEP 7: FINAL OUTPUT WITH ASCII ART ===//
-// Display random ASCII art
-console.log(getRandomItem(asciiArts));
+// // Display random ASCII art
+// console.log(getRandomItem(asciiArts));
 
-// Display a nice header
-console.log("🌟 Your Daily Motivational Message 🌟");
-console.log("");
+// // Display a nice header
+// console.log("🌟 Your Daily Motivational Message 🌟");
+// console.log("");
 
-// Generate and print the message
-console.log(generateMessage());
+// // Generate and print the message
+// console.log(generateMessage());
 
-console.log("");
-console.log("Run again for a new message and new art! ✨");
+// console.log("");
+// console.log("Run again for a new message and new art! ✨");
+
+// Helper: Pick a random item from any array
+const getRandomItem = (array) => {
+  const randomIndex = Math.floor(Math.random() * array.length);
+  return array[randomIndex];
+};
+
+// Core: Generate the motivational message
+const generateMessage = () => {
+  const affirmation = getRandomItem(messageComponents.affirmations);
+  const action = getRandomItem(messageComponents.actions);
+  const outcome = getRandomItem(messageComponents.outcomes);
+
+  return `Today, ${affirmation}.\n${action}, ${outcome}`;
+};
+
+// Final: Display everything (the "put it all together" function)
+const displayDailyMotivation = () => {
+  console.clear(); // Optional: clears terminal for a fresh feel each run
+  console.log(getRandomItem(asciiArts));
+  console.log("Your Daily Motivational Message\n");
+  console.log(generateMessage() + "\n");
+  console.log("Run again for a new message and new art!");
+};
+
+// Run the program automatically when the script is executed
+displayDailyMotivation();
