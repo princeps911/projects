@@ -36,8 +36,35 @@ const messageComponents = {
   ]
 };
 
-// For Test: Let's see what we stored
-console.log("Message components loaded successfully! ");
-console.log("We have", messageComponents.affirmations.length, "affirmations");
-console.log("We have", messageComponents.actions.length, "actions");
-console.log("We have", messageComponents.outcomes.length, "outcomes");
+// // For Test: Let's see what we stored
+// console.log("Message components loaded successfully! ");
+// console.log("We have", messageComponents.affirmations.length, "affirmations");
+// console.log("We have", messageComponents.actions.length, "actions");
+// console.log("We have", messageComponents.outcomes.length, "outcomes");
+
+
+// Helper function to get a random item from any array
+const getRandomItem = (array) => {
+  const randomIndex = Math.floor(Math.random() * array.length);
+  return array[randomIndex];
+};
+
+// Step 6: Generate the full motivational message
+const generateMessage = () => {
+  const affirmation = getRandomItem(messageComponents.affirmations);
+  const action = getRandomItem(messageComponents.actions);
+  const outcome = getRandomItem(messageComponents.outcomes);
+
+  // Combine into a cohesive, nicely formatted message
+  return `Today, ${affirmation}.\n${action}, ${outcome}`;
+};
+
+// Display a nice header
+console.log("Your Daily Motivational Message");
+console.log(""); // Empty line for spacing
+
+// Generate and print the message
+console.log(generateMessage());
+
+console.log(""); // Empty line
+console.log("You Can Run again for a new message!");
