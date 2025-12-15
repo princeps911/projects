@@ -35,6 +35,62 @@ const messageComponents = {
     "and greatness will unfold"
   ]
 };
+// Collection of motivational ASCII art
+const asciiArts = [
+  `
+   ✨ ✨ ✨
+     YOU
+    GOT
+     THIS!
+   ✨ ✨ ✨
+  `,
+
+  `
+    🌟
+   /   \\
+  /     \\
+  |  ☀   |
+   \\     /
+    \\   /
+     🌟
+  `,
+
+  `
+    🚀
+   / \\
+  /   \\
+ /     \\
+|  RISE |
+ \\     /
+  \\   /
+   \\ /
+    🚀
+  `,
+
+  `
+   💪
+  /  \\
+ /    \\
+|      |
+| STRONG|
+|      |
+ \\    /
+  \\  /
+   💪
+  `,
+
+  `
+    🌈
+   (   )
+  (     )
+ (       )
+(    🌟   )
+ (       )
+  (     )
+   (   )
+    🌈
+  `
+];
 
 // // For Test: Let's see what we stored
 // console.log("Message components loaded successfully! ");
@@ -59,12 +115,26 @@ const generateMessage = () => {
   return `Today, ${affirmation}.\n${action}, ${outcome}`;
 };
 
+// // Display a nice header
+// console.log("Your Daily Motivational Message");
+// console.log(""); // Empty line for spacing
+
+// // Generate and print the message
+// console.log(generateMessage());
+
+// console.log(""); // Empty line
+// console.log("You Can Run again for a new message!");
+
+//===STEP 7: FINAL OUTPUT WITH ASCII ART ===//
+// Display random ASCII art
+console.log(getRandomItem(asciiArts));
+
 // Display a nice header
-console.log("Your Daily Motivational Message");
-console.log(""); // Empty line for spacing
+console.log("🌟 Your Daily Motivational Message 🌟");
+console.log("");
 
 // Generate and print the message
 console.log(generateMessage());
 
-console.log(""); // Empty line
-console.log("You Can Run again for a new message!");
+console.log("");
+console.log("Run again for a new message and new art! ✨");
